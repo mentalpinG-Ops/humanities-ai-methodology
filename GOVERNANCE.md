@@ -77,7 +77,7 @@ Every document in this repository belongs to one of the classes below. Each clas
 |---|---|---|---|
 | **Methodology** | the protocols (`protocols/`) | `draft` → `current` → `stable` → `deprecated` | four-field (`name`, `version`, `status`, `last_changed`) |
 | **Specification** | `METHODOLOGY_SPEC.md` | `draft` → `current` → `stable` | `status`, `last_changed` |
-| **Process** | maintained reference / process docs (none beyond the spec at present) | `current` (in force) · `draft` (proposed, not yet adopted) · `superseded` (overtaken — see the file's banner for the successor) | `status`, `last_changed` |
+| **Process** | maintained reference / process docs: [`INSTRUCTION_FILE_SCHEMA.md`](INSTRUCTION_FILE_SCHEMA.md) | `current` (in force) · `draft` (proposed, not yet adopted) · `superseded` (overtaken — see the file's banner for the successor) | `status`, `last_changed`; a versioned process document additionally carries `name` and `version`, bumped by the version-bump rules above |
 | **Delivery** | reader-facing material under `docs/`: the onboarding page, the paste-card, the addressee map, the design brief | `draft` → `current` | `status`, `last_changed`; a document *derived* from protocols additionally carries `derived_from` (protocol @ version) and a `staleness_rule`, and may declare `class: derived-gloss` |
 | **Archive** | frozen records: public decision-records (`decisions/`) and any frozen prior versions of living docs | `historical` (frozen event record) · `superseded` (frozen prior version — carries `superseded_by`) | `status`, `last_changed` (the record's own content date) |
 
