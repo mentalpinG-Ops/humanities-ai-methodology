@@ -8,6 +8,60 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **Read-Write Boundary Protocol 0.4.0 — §2.1: a prohibition in a commission is not a boundary.** 0.3.0 gave
+  the rule for output from key-bearing material: name the fields, do not filter by pattern. The access side
+  of a delegation has the same structure. Two delegated runs had a rule in the commission that excluded
+  something; each agent reached the excluded thing with a tool it held, and both reported it themselves. A
+  third agent fetched files before checking the site's robots.txt (the file in which a site states which
+  paths automated clients may fetch), which a standing rule of the maintainer (kept in the private working
+  context) requires; the record does not say whether its commission named the check. The recorded remedy,
+  a list of allowed paths or a named place to write, has not been tested in a run; the maintainer's
+  incident record names it only as the remedy. Newly forbidden: reporting an access as limited when only a
+  prohibition in the commission (the written task the agent receives) limits it. First surfaced by the
+  assistant in an evaluation of the maintainer's incident record, adopted by the maintainer; the case
+  descriptions were checked by the assistant. Additive; minor bump.
+
+- **Tool Protocol 0.6.0 — §2.1: the hand-over also fixes the place.** The scope paragraph added in 0.4.0
+  widened the rule from character encoding to any change of content at a hand-over. Six further cases
+  show a change of the place: an empty variable, a relative path resolved against the wrong working
+  directory, an environment variable under another account, two redirections to the wrong root, and
+  command blocks in another shell's path syntax. In five of them the record mentions no error at the moment of
+  writing; in the sixth the error appeared only on the receiving side. Newly
+  forbidden: writing to a path whose resolution was not printed. First surfaced by the assistant in an
+  evaluation of the maintainer's incident record, adopted by the maintainer; the case descriptions were
+  checked by the assistant. Additive; minor bump.
+
+- **Read-Write Boundary Protocol 0.3.1 — documented cases in two paragraphs of §2.2, no new
+  rule.** "A missing decision is not a decision": a fourth case. A test's status line and freeze record
+  stated that an amendment had been adopted at a given date and hour. At that hour the maintainer had decided on the
+  procedure, and the wording they named as adopted did not yet exist. A later, separate review of the
+  test's results found it and rated it high on its own severity scale. "Why a premise-change must
+  invalidate": a documented failure of a date check standing in for a test of the named premise. Two
+  checks confirmed an outdated continuity note by modification date; a check that tested the named
+  premise found that a document outside the project had overtaken it. In a second case the newer work
+  stood in the body of the same file and not in the note. The rule they illustrate, name the premises
+  and not the date, was already in the how-to-apply list. First surfaced by the assistant in a screening
+  of the maintainer's incident record and learning notes; the maintainer decided to include them, and the
+  case descriptions were checked by the assistant. Patch:
+  cases under existing failure modes, no new rule, scope unchanged. 0.3.1 was not published on its own;
+  it reaches the public repository together with 0.4.0.
+
+- **Instruction-File Layer Schema 0.2.0 — optional project-file section "Data and consumers".** For
+  projects that hold or produce data: where the raw data lives, what is derived from it, which
+  projects consume it; raw and derived data stay separate, a consumer reads and does not write into
+  the supplier (the project that holds the data). One further script check (paths exist, consumers are members).
+  Developed jointly by the maintainer and the assistant. Additive; minor bump.
+
+- **Instruction-File Layer Schema 0.1.0 (`INSTRUCTION_FILE_SCHEMA.md`) — a Process document, status
+  `draft`.** A placement rule for AI-assistant instruction files across projects: every piece of
+  information has one place, chosen by who needs it and how fast it ages; state never goes into an
+  instruction file. Layers, a project-file skeleton, a conversion procedure and the checks a script can
+  perform. Deliberately not a protocol: the constitutive rule asks for an empirical anchor, and it was
+  filed on the day the conversion of the project files began. `GOVERNANCE.md` (Process row) lists the new document.
+  The question came from the maintainer; the layer model and the text were drafted by the assistant, and
+  the maintainer had the document filed as the draft. 0.1.0 was not published on its own; it reaches the public
+  repository together with 0.2.0.
+
 - **Read-Write Boundary Protocol 0.3.0 — the key on the reading side; a missing decision is not a
   decision; later work is a premise.** Three additions, each promoted from documented failures. §2.1:
   "never holds the key" had writing and acting in view, and a key can reach an automated step through

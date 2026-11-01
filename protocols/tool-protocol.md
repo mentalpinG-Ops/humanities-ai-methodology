@@ -1,8 +1,8 @@
 ---
 name: Tool Protocol
-version: 0.5.0
+version: 0.6.0
 status: draft
-last_changed: 2026-10-13
+last_changed: 2026-11-01
 ---
 
 # Tool Protocol
@@ -33,9 +33,12 @@ Empirical case: an op-ed publication pipeline routed text through a PowerShell H
 
 **Scope: any change of content at a hand-over, not only character encoding.** The rule was written for encodings, but the situation it describes — a change that happens silently at a transport boundary and is invisible at source and destination each taken alone — has other causes. Four are documented beside encoding (the maintainer's practice, October 2026). *Escape evaluation:* a search pattern containing a backslash sequence was passed through a shell into a file and arrived as a control character; the test built on it could no longer fail. *Invisible characters:* a byte-order mark entered the source text of two files; the code ran, and a later counter-check could not find its place in them. *Line endings:* an in-place edit removed all 272 carriage returns from a file, and the display of the same tool shows none either way; a byte count caught it. *Structural re-parsing:* commas in free text split seventeen values into keys without values when a serialisation format read them as separators, and nothing reported an error. Two further cases from the same weeks are encoding in the original sense: a text extraction from PDF files dropped diacritics, so that 22 of 46 quotations were found where 32 could be; a console's code page rejected a one-line command that contained an umlaut. **A hand-over is not faithful because its encoding has been declared.**
 
+**Scope, continued: the place, not only the content.** A hand-over also fixes where the content goes, and that can change silently too. Five causes are documented (the maintainer's practice, October 2026). *Empty variable:* a path built from a variable that held nothing put a probe script into the installation root of a tool. *Working directory:* file-write calls with a relative path resolved against the process's working directory, not against the shell's location, and created new files in a subfolder. *Account:* an environment variable that names a user profile pointed, in an administrator session that runs as another account, at that account's profile; the script stopped a service before its pre-checks, and only reading it against the account it was to run under showed this. *Redirection* (shell syntax that writes a command's output to a file): two output redirections written as `> /tmp_name` put files at the drive root and in a tool's installation folder. *Syntax:* command blocks written in the path syntax of one shell (the program that runs typed commands) were handed to a terminal panel that runs another shell, and failed there. In five of the six cases the record mentions no error at the moment of writing; in the sixth, the error appeared only in the receiving panel and reached the author through the recipient's report. **A path is not the intended place because it was written down.** This pattern was first surfaced by the assistant, in an evaluation of the maintainer's incident record, and adopted by the maintainer; the checks of the case descriptions against the record are the assistant's.
+
 **How to apply.**
 - At every transport boundary (file read/write, HTTP request/response, API call, terminal output, copy-paste), declare encoding explicitly.
 - Count, before and after the hand-over, what has to survive it — carriage returns, a particular byte sequence, the number of fields — and do not take the display of the tool that performed the edit as the count.
+- Before writing to a path built from a variable, an account, a working directory or a redirection, print the resolved path and compare it with the intended location; if the value is empty, stop. Write temporary output to a directory made for it, and use absolute paths. Without a script or hook that does this, the line is a declaration (see 2.4).
 - For HTTP / API: send `Content-Type: ...; charset=utf-8` headers explicitly; send body as UTF-8-encoded bytes, not as a string that may be re-encoded by the client.
 - For file I/O: use UTF-8 read and write functions explicitly, not the platform default.
 - Test the chain end-to-end with content that contains diacritics, non-Latin script, and special symbols *before* using it in a real publication.
