@@ -210,6 +210,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   when a consumer that pins this protocol re-read the diff instead of this file. This entry exists
   because the change shipped without one, against `CONTRIBUTING.md`'s own rule.
 
+### Changed
+
+- **README §1 — the audience is declared, not left pending.** The statement ended with "Audience specification
+  (early-career vs. established vs. mixed) pending S1", a placeholder since the first commit (2026-05-21). It now
+  says what the material is built for: a plain-language entry point under `docs/`, first of all for people early in
+  their careers, and protocols for researchers of any stage. The paragraph says that this describes the design and
+  that no reader feedback has tested it. The header line no longer lists §1 among the sections with open questions.
+  No protocol changes, no version bumps.
+
 ### Fixed
 
 - **Falsification Protocol 0.6.1 — four German words, a reference that pointed at nothing, and a wrong

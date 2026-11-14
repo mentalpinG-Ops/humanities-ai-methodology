@@ -1,6 +1,6 @@
 # Humanities-AI Methodology — Articulation Pass v0.5
 
-*Working draft, 2026-05-21. Language: English. TBD markers in §§1, 4, 5, 7 indicate Strategic Open Questions whose resolution is pending.*
+*Working draft, 2026-05-21. Language: English. TBD markers in §§4, 5, 7 indicate Strategic Open Questions whose resolution is pending.*
 
 > **Reading, not maintaining?** The reader-facing entry point lives under [`docs/`](docs/): the
 > [onboarding page](https://mentalping-ops.github.io/humanities-ai-methodology/) (plain-language front
@@ -15,7 +15,7 @@
 
 **humanities-ai-methodology** is a meta-project developing an **AI-agnostic methodology** for **humanities students and humanities scholars** working with AI tools toward **responsible, publishable outcomes**. It transcends individual fields and specific AI tools; the methodology aims to be portable across AI generations.
 
-Audience specification (early-career vs. established vs. mixed) pending S1.
+**Audience.** The methodology is written for humanities students and scholars at any career stage, in two registers. The reader-facing entry point under [`docs/`](docs/) (onboarding page, session paste-card, addressee map) is written in plain language, first of all for people early in their careers: students, doctoral candidates and first-time users of AI tools. The protocols under [`protocols/`](protocols/) are written for researchers of any stage who want to apply or audit the methodology itself. This describes how the material is built, not a tested result: no reader feedback has yet checked whether either register reaches the readers it is written for.
 
 ## 2. Motivation
 
