@@ -212,6 +212,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **Falsification Protocol 0.6.1 — four German words, a reference that pointed at nothing, and a wrong
+  section number.** The file is declared English and still carried source-language tokens: *Regel* for the
+  rules of Popper § 20 in three places (the OT-3 row, the Current-Practice table, the cross-references),
+  now *rule*, and *Anker 9* in §2.3. *Anker 9* was an anchor number from the maintainer's private Popper
+  notes; this repository defines no list of anchors, so a reader had nothing to open. The reference now
+  names the source itself. Checked against the Polish edition (Niklas 1977, p. 84): the footnote stands
+  in § 27, not in § 30 as §2.3 and the Current-Practice table had it; both places now read § 27. The same
+  table row also called § 20 rule 3 "verbatim"; the file quotes only §§ 6 and 30 in full, so the word is
+  removed. The three shorthand references of the same kind in §7 (A2, A3, A13) are left unchanged in this
+  patch. The failure mode is the one the Interpretive-Frame Protocol records for this file in May 2026
+  (language-stage form). Patch bump; scope unchanged.
 - **Falsification Protocol §2.4 — the rule sentence counted four requirements over five.** Clause (e)
   arrived with 0.4.0 and the count in the sentence above the list was not adjusted. The same slip as
   the Tool Protocol heading corrected in 0.2.1: a count written by hand next to a list is a

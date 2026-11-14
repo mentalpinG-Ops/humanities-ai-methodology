@@ -1,8 +1,8 @@
 ---
 name: Falsification Protocol
-version: 0.6.0
+version: 0.6.1
 status: draft
-last_changed: 2026-10-13
+last_changed: 2026-11-14
 ---
 
 # Falsification Protocol
@@ -69,7 +69,7 @@ A concrete instance from this repository's own short history: a workspace schema
 
 **Rule.** For load-bearing claims and load-bearing methodological commitments, the operative question is *how is this tested?*, not *how is this defended?*. Justificatory framing — "this is grounded in [tradition X]" / "this follows from [premise Y]" — does not displace the test question; it can sit alongside it, but it cannot stand in for it.
 
-**Why.** Justificatory framing is the natural register of academic writing, and it can pass for testing because both forms produce reasoned text. The two are distinct in function. Justification asks *why is this position warranted*; testing asks *under what conditions would this position be wrong*. A protocol that operates only in justification mode accumulates reasons-for but not conditions-against, and over time loses contact with what would have to change for the protocol itself to change. Popper's reformulation (§ 30 footnote 1959, Anker 9): *„W jaki sposób możemy najlepiej dokonać krytyki naszych teorii (hipotez, domysłów) zamiast brać je w obronę przed wątpliwościami?"* — How can we best criticise our theories instead of defending them against doubt. The protocol takes this as a working rule, not as a slogan.
+**Why.** Justificatory framing is the natural register of academic writing, and it can pass for testing because both forms produce reasoned text. The two are distinct in function. Justification asks *why is this position warranted*; testing asks *under what conditions would this position be wrong*. A protocol that operates only in justification mode accumulates reasons-for but not conditions-against, and over time loses contact with what would have to change for the protocol itself to change. Popper's reformulation (§ 27, 1959 footnote): *„W jaki sposób możemy najlepiej dokonać krytyki naszych teorii (hipotez, domysłów) zamiast brać je w obronę przed wątpliwościami?"* — How can we best criticise our theories instead of defending them against doubt. The protocol takes this as a working rule, not as a slogan.
 
 **How to apply.**
 - For methodological commitments captured in ADRs, the decision record should contain a *Falsifier* section alongside *Context*, *Decision*, *Consequences* — naming what would have to change for the decision to be revisited. Without this, the ADR is justification-only.
@@ -122,7 +122,7 @@ The protocol's patterns translate to ten operational tests applicable to humanit
 |---|---|---|---|
 | OT-1 | Demarcation | What would falsify this load-bearing claim? | No answer available; claim treated as empirical without specifiable falsifier |
 | OT-2 | Universal-claim reframing | Is the claim universal in form? If yes, has it been reframed as *tested-in-N-cases, falsifiable by Z*? | Universal form retained without scope-and-falsifier qualification |
-| OT-3 | Auxiliary-hypothesis admissibility (per Popper § 20 Regel 1) | Does this added rule / protocol / patch increase what the methodology forbids? | No additional constraint introduced; addition is decoration or face-saving |
+| OT-3 | Auxiliary-hypothesis admissibility (per Popper § 20 rule 1) | Does this added rule / protocol / patch increase what the methodology forbids? | No additional constraint introduced; addition is decoration or face-saving |
 | OT-4 | Detection rule (per Popper § 20) | Has an ad-hoc save (in the methodology, the analysis, or the publication) been performed? If yes, has the whole system been re-tested, not only the patch? | Ad-hoc save accepted in isolation, downstream not re-examined |
 | OT-5 | Reproducibility before methodology-revision (per Popper § 22) | Is the proposed protocol-revision grounded in a single failure-instance, or in a reproducible pattern? | One-off finding promoted to protocol change without second-instance confirmation |
 | OT-6 | Test-mode reframing | For each load-bearing claim or decision, has the test-mode question (*how is this tested?*) been answered, not only the justification question (*how is this grounded?*)? | Justification given, no falsifier paired |
@@ -142,14 +142,14 @@ Falsification protocol does not replace the existing five protocols; it sharpens
 | Existing pattern | Protocol | Popper-anchor (already aligned) |
 |---|---|---|
 | *Search-Absence ≠ Proof-of-Absence* | source-protocol §2.3 | verification/falsification asymmetry (Popper § 6, verbatim) |
-| *Lexicon Stability* | interpretive-frame-protocol §2.1 | methodological rule as irrevocable decision (Popper § 20 Regel 3, verbatim) |
+| *Lexicon Stability* | interpretive-frame-protocol §2.1 | methodological rule as irrevocable decision (Popper § 20 rule 3) |
 | *Composition Drift* + *Descriptive Accuracy* | writing-protocol §2.1 / §2.2 | pile-driver image, § 30 (prior acceptance does not survive re-load) + psychological certainty ≠ justification |
 
 Three patterns carry Popper-anchor *claims* but exhibit *fit-gaps* that this protocol names so they can be addressed:
 
 | Existing pattern | Claimed anchor | Mismatch |
 |---|---|---|
-| *Discrediting-Frame Inoculation* | test-mode (Popper § 30, 1959 footnote) | Functionally a defense move (preemptive acknowledgment), not test-mode reframing |
+| *Discrediting-Frame Inoculation* | test-mode (Popper § 27, 1959 footnote) | Functionally a defense move (preemptive acknowledgment), not test-mode reframing |
 | *Actant Self-Check* (all three audits) | implicit reproducibility | Single-coder by design; empirical evidence from the museum-exhibition-op-ed case that self-check alone is bias-susceptible |
 | *Tool Protocol §Pre-Production Validation* | falsifier-set bipartition (Popper) | No explicit falsifier-set per tool; tests are present but the set of conditions that would identify the tool as broken is not enumerated |
 
@@ -187,7 +187,7 @@ In all five cases the failure was caught and absorbed as methodology-evidence ra
 ## 7. Cross-Refs
 
 - [source protocol](source-protocol.md) — source intake; *Search-Absence* pattern shares A2.
-- [interpretive-frame protocol](interpretive-frame-protocol.md) — analytical stage; *Lexicon Stability* shares A3 + § 20 Regel 3.
+- [interpretive-frame protocol](interpretive-frame-protocol.md) — analytical stage; *Lexicon Stability* shares A3 + § 20 rule 3.
 - [writing protocol](writing-protocol.md) — composition stage; *Composition Drift* shares A13.
 - [actant self-check](actant-self-check.md) — voice positionality; mismatch flagged (single-coder vs OT-5).
 - [tool protocol](tool-protocol.md) — infrastructure layer; mismatch flagged (no explicit falsifier-set per Popper § 21).
