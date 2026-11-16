@@ -217,7 +217,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   says what the material is built for: a plain-language entry point under `docs/`, first of all for people early in
   their careers, and protocols for researchers of any stage. The paragraph says that this describes the design and
   that no reader feedback has tested it. The header line no longer lists §1 among the sections with open questions.
-  No protocol changes, no version bumps.
+  Claude (Anthropic) drafted the paragraph in a session with the maintainer. No protocol changes, no version bumps.
 
 ### Fixed
 
@@ -227,11 +227,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   § 20 of the edition does not number its rules. The three places now name the rule by its content: the rule
   on auxiliary hypotheses (OT-3) and the rule against covertly changing how undefined concepts are used (the
   Current-Practice table and the cross-references). "1959 footnote" in §2.3 and the fit-gap table now reads
-  "footnote *1", the mark the edition prints; the year is not given on that page. What was checked: § 27 on
-  p. 84 and § 20 on pp. 71–72, in the text layer of the scanned edition, not on the page image. Not checked:
-  the year of the starred footnotes. Claude (Anthropic) drafted both patches in sessions with the maintainer;
-  one agent per gate dimension group read them (a Haiku agent for the lexicon, a Sonnet agent for the judged
-  dimensions, about 255 000 tokens for the gate run of 2026-11-16). Patch bump; scope unchanged.
+  "footnote *1", the mark the edition prints; the year is not given on that page. What was checked: § 27
+  (it begins on p. 83; the footnote *1 with the quoted question stands on p. 84) and § 20 (pp. 71–72), in the
+  text layer of the scanned edition, not on the page image. Not checked: the year of the starred footnotes.
+  A starred footnote on p. 72 cites a journal volume of 1959, which suggests that the starred notes belong to a
+  later edition than the 1934 text; the edition's own explanation of the stars was not found in the text layer
+  of its preface. Claude (Anthropic) drafted both patches in sessions with the maintainer. The maintainer's
+  pre-publication check for scholarly texts (eleven dimensions, run on 2026-11-16) was carried out by one
+  Haiku agent for the lexicon and one Sonnet agent for the judged dimensions; the token counts of those two
+  agents are kept in the maintainer's practice repository, in `promotion-entwuerfe/2026-11-16-falsification-0.6.2-attributions.md`.
+  Patch bump; scope unchanged.
 - **Falsification Protocol 0.6.1 — four German words, a reference that pointed at nothing, and a wrong
   section number.** The file is declared English and still carried source-language tokens: *Regel* for the
   rules of Popper § 20 in three places (the OT-3 row, the Current-Practice table, the cross-references),
