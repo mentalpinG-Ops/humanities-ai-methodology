@@ -212,6 +212,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **README §4 — the normative grounding of "responsible" is stated, not left pending.** §4 listed five
+  candidates and said the decision was pending (marker S2, open since the first commit). It now says what the
+  repository practises: a fallibilist position, in which work counts as responsible when it finds its own
+  errors, records them and changes its rules because of them. The section gives the support (most protocols end
+  in a gallery of the failures their patterns were lifted from; §3 makes such an anchor a condition of entry;
+  the falsification protocol applies the same demand to the methodology itself, with Popper's image of piles
+  driven into a swamp quoted from §30), then the exceptions: patterns 2.1 to 2.3 of the falsification protocol
+  take their criterion from Popper, the discrediting-frame inoculation was added before any such attack, the
+  provenance protocol answers a requirement of the maintainer, and one pattern of the tool protocol comes from a
+  decision that averted a failure. It states what would refute the reading. Pragmatism is named as an
+  unchecked affinity with one known friction (Popper, §84, on truth as usefulness); critical theory and care
+  ethics are named as axes that have not yet produced a rule; discourse ethics is the standard by which reader
+  feedback is received. The sentence coupling the question to the choice of a methodology for the
+  meta-project is dropped, and deliberate eclecticism is not adopted. The header line and the closing
+  versioning line no longer list §4 among the open questions. The classification of the protocols' patterns
+  by origin was done by four agents (Claude, Sonnet class) and the exceptions named in the text were checked
+  by the assistant against the protocol text; the Popper passage was read in a scanned text layer and not on
+  the page image. Claude (Anthropic) drafted the section; the maintainer attested the wording on 2026-11-16.
+  No protocol changes, no version bumps.
+
 - **README §1 — the audience is declared, not left pending.** The statement ended with "Audience specification
   (early-career vs. established vs. mixed) pending S1" (S1 was an open item of the maintainer's private planning), a placeholder since the first commit (2026-05-21). It now
   says what the material is built for: a plain-language entry point under `docs/`, first of all for people early in

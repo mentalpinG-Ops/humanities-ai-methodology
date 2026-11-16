@@ -1,6 +1,6 @@
 # Humanities-AI Methodology — Articulation Pass v0.5
 
-*Working draft, 2026-05-21. Language: English. TBD markers in §§4, 5, 7 indicate Strategic Open Questions whose resolution is pending.*
+*Working draft, 2026-05-21. Language: English. TBD markers in §§5, 7 indicate Strategic Open Questions whose resolution is pending.*
 
 > **Reading, not maintaining?** The reader-facing entry point lives under [`docs/`](docs/): the
 > [onboarding page](https://mentalping-ops.github.io/humanities-ai-methodology/) (plain-language front
@@ -35,17 +35,21 @@ This repository therefore documents no running system and holds no project-inter
 
 **Publication strategy** is *phased*: working draft (this repo + a companion blog format) without peer-review gate as the initial form; methodologically citable from day one. Escalation to peer review (a methods paper) when a maturity threshold is reached — maturity criteria pending S5.
 
-## 4. Normative grounding *[TBD — S2]*
+## 4. Normative grounding
 
-The normative grounding of *"responsible"* is not yet fixed. Candidates on the table:
+*"Responsible"* in this methodology means what the repository practises, and the practice is fallibilist: work counts as responsible when it finds its own errors, records them, and changes its rules because of them. This section states the position the protocols already hold. It does not choose one from outside.
 
-- **Frankfurt School / Critical Theory** — consistent with the ideology-critical orientation of the op-ed work that triggered the meta-project.
-- **Discourse ethics (Habermas)** — procedural; well-matched to a working-draft plus community-feedback mode.
-- **Care ethics** — relational; fits the reader-audience relation.
-- **Pragmatism (Dewey, Peirce)** — a hypothesis-test-revision cycle that is naturally compatible with phased publication.
-- **Deliberate eclecticism** — methodological pluralism rather than single-tradition commitment.
+**The record in the protocols.** Most protocols end in a gallery of the failures from which their patterns were lifted: a misattributed detail and a misread gesture in a published analysis, replacement characters in the published text, a status label that said "stable" over a draft. §3 makes such an anchor a condition of entry: no protocol without an empirical anchor in documented practice. The falsification protocol turns the same demand on the methodology itself. Its rules are piles driven into a swamp, not a foundation. In Popper's image (*Logika odkrycia naukowego*, § 30, in the rendering of the falsification protocol): *"We stop driving the piles not at all because we have reached firm ground. We simply stop when we judge that they hold firmly enough to carry the structure, at least for the time being."* §6 states the consequence: an error under live load is an argument for the methodology, because it shows a gap that can be repaired.
 
-Decision pending. Recursively coupled to the backlog question *"which methodology for the meta-project itself"* (Lean vs. Action Research vs. TQM/PDCA vs. Pragmatist Inquiry vs. Reflective Practice). Both questions likely require joint resolution so that methodological consistency is preserved between norm and norm-development.
+**Exceptions, and what would refute this reading.** Not every rule comes from a failure. Patterns 2.1 to 2.3 of the falsification protocol take their criterion from Popper. The discrediting-frame inoculation of the actant self-check was added before any such attack had occurred. The provenance protocol answers a requirement the maintainer stated. One pattern of the tool protocol, *declare versus enforce*, comes from a decision that averted a failure. The grounding in failures is the main way rules enter, not the only one. The reading is wrong wherever a rule has neither a documented case nor a marked other origin (borrowed, prophylactic, required); such a rule is given its anchor, marked, or removed.
+
+**Relation to pragmatism.** The position is fallibilist after Popper; the falsification protocol is its source. Whether it is also pragmatist is open. The pragmatist author to whom the maintainer's own working questions refer is Richard Rorty (*Contingency, Irony, and Solidarity*, 1989), whom the maintainer has read in full; no rule of the protocols is derived from him, and no pragmatist text, his included, has been checked against the protocols, so the affinity is unchecked. One point of friction is known: Popper rejects defining truth as usefulness or success and keeps the corroboration of a theory apart from its truth (*Logika odkrycia naukowego*, § 84). §5 is where the relation is to be checked.
+
+**Critical theory and care ethics.** Two traditions are named as axes beside this position: critical theory (the Frankfurt School) and care ethics. Neither has yet produced a rule of its own. Critical theory appears in the protocols only as material a text may engage, for which the actant self-check prescribes open citation (§ 2.3). Care ethics appears in no protocol. They are named so that a later rule can be traced to them.
+
+**Discourse ethics and reader feedback.** Discourse ethics (Habermas) is the standard by which reader feedback is received: an objection is answered with reasons, and the methodology changes only for reasons that can be stated and checked, whoever raises them. This holds for the working-draft mode of §3 and for the external read-tests named in §7. It is a standard for the feedback procedure, not a ground of the methodology.
+
+Deliberate eclecticism, listed as a candidate in earlier drafts, is not adopted.
 
 ## 5. Position in existing literature *[TBD — S3]*
 
@@ -118,4 +122,4 @@ Practitioner (in-house / employer) use of CC BY-SA 4.0 material is permissible w
 
 ---
 
-*Versioning: v0.5 — intermediate working draft after a language pivot from a German predecessor. v1 follows after resolution of the open questions in §4 and §5. Substantial structural changes trigger a version bump; inline patch edits do not.*
+*Versioning: v0.5 — intermediate working draft after a language pivot from a German predecessor. v1 follows after resolution of the open question in §5. Substantial structural changes trigger a version bump; inline patch edits do not.*
