@@ -212,6 +212,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **Paste-card and onboarding page — "every rule" becomes "most rules".** Four
+  sentences said that every rule was distilled from a real, documented mistake. §4 of the README now states
+  that this holds for most rules and not for all: the actant self-check calls its discrediting-frame
+  inoculation prophylactic, and other patterns have other origins. The sentences now say "most", and the card
+  names rule 10 (the inoculation) as an example. The gate run on the §4 change found the contradiction between
+  §4 and these sentences. Claude (Anthropic) drafted the wording; the maintainer's attestation is
+  recorded in the private working repository. No protocol changes, no version bumps.
+
 - **README §4 — the normative grounding of "responsible" is stated, not left pending.** §4 listed five
   candidates and said the decision was pending (marker S2, an item of the maintainer's private planning, open
   since the first commit). It now says what the repository practises: a fallibilist position, in which work
@@ -229,7 +237,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   header line and the closing versioning line no longer list §4 among the open questions. Claude (Anthropic)
   drafted the section. Four agents (Claude, Sonnet class) classified the origin of the protocols' patterns:
   of 47 patterns and sub-clauses they found a failure case for 36 and another origin for 9, and could not
-  classify 2; the text says "most". The assistant checked the exceptions named in the text against the protocol
+  classify 2; the text says "most". The count depends on how finely the patterns are divided, and
+  the agents' entries were not each re-read. The assistant checked the exceptions named in the text against the protocol
   text. Popper §84 was read in a scanned text layer and not on the page image; the §30 quotation is the
   falsification protocol's rendering, checked against the Polish edition in earlier runs of the pre-publication
   check. The label "pragmatist" and the sentence on discourse ethics were introduced by the assistant; no text of

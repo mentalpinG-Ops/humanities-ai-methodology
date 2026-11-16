@@ -91,5 +91,5 @@ Then one last pass, three quick rounds: quotes vs. originals · "shows X" senten
 
 ---
 
-Every rule above was distilled from a documented, real mistake — the stories and the reasoning live in the four full protocols: source, interpretive-frame, writing, actant self-check.
+Most rules above were distilled from a documented, real mistake; rule 10, for instance, was added before any such mistake — the stories and the reasoning live in the four full protocols: source, interpretive-frame, writing, actant self-check.
 Not covered here: checking your tools themselves (encoding, OCR, file readers) and the three advanced self-audit protocols — falsification, provenance, read-write boundary.
