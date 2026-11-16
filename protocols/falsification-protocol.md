@@ -1,6 +1,6 @@
 ---
 name: Falsification Protocol
-version: 0.6.2
+version: 0.6.3
 status: draft
 last_changed: 2026-11-16
 ---
@@ -142,7 +142,7 @@ Falsification protocol does not replace the existing five protocols; it sharpens
 | Existing pattern | Protocol | Popper-anchor (already aligned) |
 |---|---|---|
 | *Search-Absence ≠ Proof-of-Absence* | source-protocol §2.3 | verification/falsification asymmetry (Popper § 6, verbatim) |
-| *Lexicon Stability* | interpretive-frame-protocol §2.1 | methodological rule as irrevocable decision (Popper § 20, the rule against covertly changing how undefined concepts are used) |
+| *Lexicon Stability* | interpretive-frame-protocol §2.1 | methodological rule as irrevocable decision (Popper § 20, the rule against covertly changing how undefined concepts fixed by their use are used) |
 | *Composition Drift* + *Descriptive Accuracy* | writing-protocol §2.1 / §2.2 | pile-driver image, § 30 (prior acceptance does not survive re-load) + psychological certainty ≠ justification |
 
 Three patterns carry Popper-anchor *claims* but exhibit *fit-gaps* that this protocol names so they can be addressed:
@@ -187,7 +187,7 @@ In all five cases the failure was caught and absorbed as methodology-evidence ra
 ## 7. Cross-Refs
 
 - [source protocol](source-protocol.md) — source intake; *Search-Absence* pattern shares A2.
-- [interpretive-frame protocol](interpretive-frame-protocol.md) — analytical stage; *Lexicon Stability* shares A3 + Popper § 20 (no covert change in how undefined concepts are used).
+- [interpretive-frame protocol](interpretive-frame-protocol.md) — analytical stage; *Lexicon Stability* shares A3 + Popper § 20 (no covert change in how usage-fixed undefined concepts are used).
 - [writing protocol](writing-protocol.md) — composition stage; *Composition Drift* shares A13.
 - [actant self-check](actant-self-check.md) — voice positionality; mismatch flagged (single-coder vs OT-5).
 - [tool protocol](tool-protocol.md) — infrastructure layer; mismatch flagged (no explicit falsifier-set per Popper § 21).

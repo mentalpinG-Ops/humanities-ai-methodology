@@ -221,6 +221,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **Falsification Protocol 0.6.3 — one rule stated more widely than Popper states it.** The second run of the
+  maintainer's pre-publication check (2026-11-16) read the 0.6.2 wording against the Polish edition. Popper's
+  ban on a covert change of use (Karl R. Popper, *Logika odkrycia naukowego*, transl. Urszula Niklas, Warszawa:
+  PWN, 1977, p. 72) concerns the undefined universal names whose meaning is fixed by their use, not undefined
+  concepts in general. The Current-Practice row and the cross-reference now say "fixed by their use" and
+  "usage-fixed". Read in the text layer of the scanned edition, not on the page image. The shorthand A3 in the
+  cross-reference is still not defined in this repository; it is left as in 0.6.1 and 0.6.2 and named in the
+  maintainer's practice repository as an open point. Claude (Anthropic) drafted the patch in a session with the
+  maintainer. Patch bump; scope unchanged.
 - **Falsification Protocol 0.6.2 — two attributions that the Polish edition does not carry.** The publication
   gate (tier T3, 2026-11-16) read 0.6.1 against the Polish edition and found the same kind of slip that 0.6.1
   removed for *Anker 9*. "Rule 1" and "rule 3" of § 20 were a numbering from the maintainer's private notes;
