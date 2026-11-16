@@ -213,7 +213,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - **README §1 — the audience is declared, not left pending.** The statement ended with "Audience specification
-  (early-career vs. established vs. mixed) pending S1", a placeholder since the first commit (2026-05-21). It now
+  (early-career vs. established vs. mixed) pending S1" (S1 was an open item of the maintainer's private planning), a placeholder since the first commit (2026-05-21). It now
   says what the material is built for: a plain-language entry point under `docs/`, first of all for people early in
   their careers, and protocols for researchers of any stage. The paragraph says that this describes the design and
   that no reader feedback has tested it. The header line no longer lists §1 among the sections with open questions.
@@ -221,15 +221,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **Falsification Protocol 0.6.2 — two attributions that the Polish edition does not carry.** The publication
+  gate (tier T3, 2026-11-16) read 0.6.1 against the Polish edition and found the same kind of slip that 0.6.1
+  removed for *Anker 9*. "Rule 1" and "rule 3" of § 20 were a numbering from the maintainer's private notes;
+  § 20 of the edition does not number its rules. The three places now name the rule by its content: the rule
+  on auxiliary hypotheses (OT-3) and the rule against covertly changing how undefined concepts are used (the
+  Current-Practice table and the cross-references). "1959 footnote" in §2.3 and the fit-gap table now reads
+  "footnote *1", the mark the edition prints; the year is not given on that page. What was checked: § 27 on
+  p. 84 and § 20 on pp. 71–72, in the text layer of the scanned edition, not on the page image. Not checked:
+  the year of the starred footnotes. Claude (Anthropic) drafted both patches in sessions with the maintainer;
+  one agent per gate dimension group read them (a Haiku agent for the lexicon, a Sonnet agent for the judged
+  dimensions, about 255 000 tokens for the gate run of 2026-11-16). Patch bump; scope unchanged.
 - **Falsification Protocol 0.6.1 — four German words, a reference that pointed at nothing, and a wrong
   section number.** The file is declared English and still carried source-language tokens: *Regel* for the
   rules of Popper § 20 in three places (the OT-3 row, the Current-Practice table, the cross-references),
   now *rule*, and *Anker 9* in §2.3. *Anker 9* was an anchor number from the maintainer's private Popper
   notes; this repository defines no list of anchors, so a reader had nothing to open. The reference now
-  names the source itself. Checked against the Polish edition (Niklas 1977, p. 84): the footnote stands
+  names the source itself. Checked against the Polish edition (Karl R. Popper, *Logika odkrycia naukowego*,
+  transl. Urszula Niklas, Warszawa: PWN, 1977, p. 84): the footnote stands
   in § 27, not in § 30 as §2.3 and the Current-Practice table had it; both places now read § 27. The same
-  table row also called § 20 rule 3 "verbatim"; the file quotes only §§ 6 and 30 in full, so the word is
-  removed. The three shorthand references of the same kind in §7 (A2, A3, A13) are left unchanged in this
+  table row also called § 20 rule 3 "verbatim"; the three anchor quotations at the top of the file come from
+  §§ 6 and 30, and § 20 is not quoted, so the word is removed. The three shorthand references of the same kind in §7 (A2, A3, A13) are left unchanged in this
   patch. The failure mode is the one the Interpretive-Frame Protocol records for this file in May 2026
   (language-stage form). Patch bump; scope unchanged.
 - **Falsification Protocol §2.4 — the rule sentence counted four requirements over five.** Clause (e)
