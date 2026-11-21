@@ -255,6 +255,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- **README §4 and the onboarding page — three light findings of the third gate run (2026-11-16) closed.** (1)
+  `docs/index.html` still promised "the original mistakes" behind every bracketed rule name; it now says "for
+  most rules", as the card and README §4 do (rule 10 was added before any such mistake). (2) The sentences
+  that state an absence in README §4 named only the kind of search and its date; they now name the search
+  terms ("Rorty", "pragmati"; "critical theory", "Frankfurt"; "care ethic", "ethics of care", "Fürsorge"),
+  and the searches over the protocol files were repeated on 2026-11-21 with the same result. (3) The word
+  "fallibilist" occurs in no protocol; §4 now says so ("fallibil", 2026-11-21, no match) and states, in the
+  section itself and not only here, that the label "pragmatist" and the sentence on discourse ethics were
+  introduced by the assistant. The gate report also found the word absent from the text layer of the Polish
+  edition of Popper; that search was not repeated. Claude (Anthropic) drafted the wording; the maintainer
+  approved it on 2026-11-22. No protocol changes, no version bumps.
+
 - **Falsification Protocol 0.6.3 — one rule stated more widely than Popper states it.** The second run of the
   maintainer's pre-publication check (2026-11-16) read the 0.6.2 wording against the Polish edition. Popper's
   ban on a covert change of use (Karl R. Popper, *Logika odkrycia naukowego*, transl. Urszula Niklas, Warszawa:
