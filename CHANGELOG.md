@@ -8,6 +8,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- **Instruction-File Layer Schema 0.3.0 — nested instruction files and rule registers.** §3.1: a file in a
+  subfolder holds what applies only there, the parent names it, and it must not contradict its parent. The
+  reason is that tools differ on a contradiction: Claude Code, by its documentation, adds a subfolder file to the
+  files already loaded without overriding them, the AGENTS.md convention gives precedence to the nearest
+  file (both read 2026-12-22 by the assistant and again by an agent, verification level `agent-reported`). §3.2: rules that others set go into a register per scope, not into an
+  instruction file; an entry carries identifier, rule, source and passage, rank, verification level and the
+  date of the check, and a conflict between scopes is decided by the owner, one at a time. For these two additions §7 lists two
+  script checks (nested files named in the parent; registers exist with all six fields) and two checks by a
+  person; the maintainer's script performs neither of the two script checks. Both additions are thin: a search
+  on 2026-12-22 of six of the maintainer's projects found no nested file in use
+  (tool and query of that search were not recorded; a file-name search with `find` over five of the six found none either; two further projects were not searched), and one project uses the register in part (§9). The need came from the maintainer, the assistant derived the pattern from a source file of one
+  project, the maintainer decided how conflicts are handled and has not yet reviewed the wording.
+
 - **Read-Write Boundary Protocol 0.4.0 — §2.1: a prohibition in a commission is not a boundary.** 0.3.0 gave
   the rule for output from key-bearing material: name the fields, do not filter by pattern. The access side
   of a delegation has the same structure. Two delegated runs had a rule in the commission that excluded
@@ -211,6 +224,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   because the change shipped without one, against `CONTRIBUTING.md`'s own rule.
 
 ### Changed
+
+- **Instruction-File Layer Schema 0.3.0 — the headings of project files are fixed.** §4 now gives nine
+  literal level-2 headings in English, six required and three optional (0.2.0 named the sections in free
+  words). A section that fits none becomes a level-3 heading; order is not checked; projects kept for someone
+  else and archived projects are outside the skeleton. §6 and §7 follow, and §7 now says where the
+  maintainer's script falls short of the list. **Not backwards-compatible:** a project file that met 0.2.0
+  with headings in other words fails a literal check until its headings are renamed. §4 also says now that
+  paths in *Data and consumers* are written relative to the project folder, which 0.2.0 left open; a section
+  with paths relative to another folder no longer meets the schema. It is bumped as minor
+  because the document is still a draft. §9 records that the six files inspected carry German equivalents for
+  five of the six required headings and, in at least five of the six files, `## Cross-References` for the
+  sixth, and that the script reported two existing paths as missing, a report that is correct against this
+  version because of that path rule.
+  The maintainer decided to fix the headings and, for this document, their language (English); the assistant
+  proposed the list.
 
 - **Paste-card and onboarding page — "every rule" becomes "most rules".** Four
   sentences said that every rule was distilled from a real, documented mistake. §4 of the README now states
