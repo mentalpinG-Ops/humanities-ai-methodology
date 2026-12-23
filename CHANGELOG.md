@@ -225,6 +225,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **Instruction-File Layer Schema 0.3.0 — status `draft` becomes `current`.** The maintainer set the status on
+  2026-12-23, after the headings of seven project files had been changed to those of §4. The introduction no
+  longer makes the status depend on a reading by someone other than the author, and says that no such reading
+  is recorded. §7 names what the maintainer's script checks since that day, and §9 records the conversion and
+  the run of the script. No rule changes, no version bump. Claude (Anthropic) drafted the wording.
+
 - **Instruction-File Layer Schema 0.3.0 — the headings of project files are fixed.** §4 now gives nine
   literal level-2 headings in English, six required and three optional (0.2.0 named the sections in free
   words). A section that fits none becomes a level-3 heading; order is not checked; projects kept for someone
@@ -232,8 +238,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   maintainer's script falls short of the list. **Not backwards-compatible:** a project file that met 0.2.0
   with headings in other words fails a literal check until its headings are renamed. §4 also says now that
   paths in *Data and consumers* are written relative to the project folder, which 0.2.0 left open; a section
-  with paths relative to another folder no longer meets the schema. It is bumped as minor
-  because the document is still a draft. §9 records that the six files inspected carry German equivalents for
+  with paths relative to another folder no longer meets the schema. It was bumped as minor
+  because the document was still a draft. §9 records that the six files inspected carry German equivalents for
   five of the six required headings and, in at least five of the six files, `## Cross-References` for the
   sixth, and that the script reported two existing paths as missing, a report that is correct against this
   version because of that path rule.
