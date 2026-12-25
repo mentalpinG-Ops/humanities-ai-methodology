@@ -225,6 +225,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- **Instruction-File Layer Schema 0.4.0 — a rule register has a fixed form.** §3.2: a register is a file of
+  tab-separated values named `rule-register.tsv` or ending in `-rule-register.tsv`, with six fixed column names,
+  no empty field and listed values for rank and verification level; the instruction file names it by its path
+  from the project folder. Version 0.3.0 named the fields and left the form open, so no script could check a
+  register. **Not backwards-compatible for registers:** one kept in another form no longer meets the schema. It
+  is bumped as minor because the version is still below 1.0.0 and the only partial register recorded in §9 has
+  been moved. §7 adds the check of headings for dates and attributions, which §4 already forbade, and says what
+  the maintainer's script checks since 2026-12-24. §3.1: the maintainer has read the two documentation pages, and
+  the level of the two statements rises from `agent-reported` to `deep-read`. §9 records the first two registers
+  in this form and marks the date 2026-11-22 as the maintainer's own statement. The maintainer decided on the file
+  type and on the heading check; the assistant proposed the names, columns and values. Claude (Anthropic) drafted
+  the wording, which the maintainer has not yet reviewed.
+
 - **Instruction-File Layer Schema 0.3.0 — status `draft` becomes `current`.** The maintainer set the status on
   2026-12-23, after the headings of seven project files had been changed to those of §4. The introduction no
   longer makes the status depend on a reading by someone other than the author, and says that no such reading
